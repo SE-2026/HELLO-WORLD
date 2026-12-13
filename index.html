@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#10141a">
+  <meta name="description" content="《HELLO WORLD》是一款单人俯视角动作冒险游戏。从白庭训练馆出发，守村、修桥，去山顶见一位老朋友。观看中文实机演示，下载 Windows 64 位正式版。">
+  <meta property="og:title" content="HELLO WORLD · 单人动作冒险游戏">
+  <meta property="og:description" content="教官刚说完陪练不会还手，它就举起了锤子。">
+  <meta property="og:image" content="https://se-2026.github.io/HELLO-WORLD/media/valley.jpg">
+  <meta property="og:url" content="https://se-2026.github.io/HELLO-WORLD/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='8' fill='%230e141b'/%3E%3Cpath d='M10 9v28M26 9v28M10 23h16' fill='none' stroke='%23f1f0e9' stroke-width='4'/%3E%3Cpath d='M31 35h10' stroke='%23ffce78' stroke-width='4'/%3E%3C/svg%3E">
+  <title>HELLO WORLD · 游戏官网</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" as="image" href="media/valley.jpg">
+  <script defer src="player.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="mark" viewBox="0 0 52 38"><path stroke="currentColor" fill="none" stroke-width="4.3" d="M4 2v34M25 2v34M4 19h21"/><path stroke="#ffd187" stroke-width="4.3" d="M32 34h17"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="dl" viewBox="0 0 24 24"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3.5v17L21 12z"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="m4 4 16 16M4 20 20 4"/></symbol>
+  </defs>
+</svg>
+<header id="top">
+  <div class="wrap bar">
+    <a class="home" href="#top" aria-label="HELLO WORLD 首页"><svg aria-hidden="true"><use href="#mark"/></svg></a>
+    <nav aria-label="主导航">
+      <a href="#story">故事</a><a href="#gallery">实机画面</a><a href="#guide">试玩指南</a>
+      <a href="https://github.com/SE-2026/HELLO-WORLD/issues/new/choose">反馈<svg class="i" aria-hidden="true"><use href="#out"/></svg></a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-label="游戏下载与场景预览">
+    <div class="back" aria-hidden="true">
+      <img class="scene current" src="media/valley.jpg" alt="" fetchpriority="high">
+      <img class="scene" src="media/sky.jpg" alt="">
+      <img class="scene" src="media/pass.jpg" alt="">
+      <img class="scene" src="media/summit.jpg" alt="">
+    </div>
+    <div class="wrap hero-inner">
+      <div class="intro">
+        <div class="over"><span class="rule"></span>单人 · 俯视角动作冒险</div>
+        <h1 aria-label="HELLO WORLD">
+          <svg role="img" aria-label="HELLO WORLD" viewBox="0 0 851 92" class="word">
+            <g stroke="currentColor" stroke-width="8" fill="none" stroke-linejoin="miter" stroke-linecap="square">
+              <path d="M5 5v82M47 5v82M5 46h42 M119 5H78v82h41M78 46h36 M151 5v82h40M224 5v82h40 M308 5h23l10 10v62l-10 10h-23l-10-10V15Z"/>
+              <path d="M441 5l6 82 19-40 19 40 6-82 M535 5h23l10 10v62l-10 10h-23l-10-10V15Z M600 87V5h32l11 11v21l-11 10h-32m21 0 22 40 M676 5v82h40 M749 5h28l15 15v52l-15 15h-28Z"/>
+              <path class="cursor" d="M816 87h30"/>
+            </g>
+          </svg>
+        </h1>
+        <p class="hook">“只要你站在圈里，它就不会还手。”<br>下一秒，陪练举起了锤子。</p>
+        <div class="actions">
+          <a class="btn download" href="https://github.com/SE-2026/HELLO-WORLD/releases/download/v1.0.0/HELLO-WORLD-v1.0.0-Win64.zip"><svg class="i" aria-hidden="true"><use href="#dl"/></svg>下载游戏</a>
+          <a class="btn watch" href="media/trailer.mp4" data-watch><svg class="i" aria-hidden="true"><use href="#play"/></svg>实机演示 <small>01:57</small></a>
+        </div>
+        <p class="spec">Windows 64 位 <b>·</b> 1.81 GB <b>·</b> <a href="https://github.com/SE-2026/HELLO-WORLD/releases/tag/v1.0.0">v1.0.0</a> <b>·</b> <a href="https://github.com/SE-2026/HELLO-WORLD/blob/main/PLAY.md">试玩许可</a></p>
+      </div>
+      <div class="selector" aria-label="切换游戏场景">
+        <div class="reel">
+          <button type="button" aria-pressed="true" data-caption="村口的风车"><img src="media/valley.jpg" alt="村口的风车"></button>
+          <button type="button" aria-pressed="false" data-caption="流星坠落"><img src="media/sky.jpg" alt="流星坠落"></button>
+          <button type="button" aria-pressed="false" data-caption="山口的守卫"><img src="media/pass.jpg" alt="山口的守卫"></button>
+          <button type="button" aria-pressed="false" data-caption="山顶的火堆"><img src="media/summit.jpg" alt="山顶的火堆"></button>
+        </div>
+        <div class="paging">
+          <span aria-live="polite" class="position"><span id="count">01</span><span class="hair"></span><span id="caption">村口的风车</span></span>
+          <button type="button" class="prev" aria-label="上一处场景"><svg class="i" aria-hidden="true"><use href="#arrow"/></svg></button>
+          <button type="button" class="next" aria-label="下一处场景"><svg class="i" aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="wrap story" id="story">
+    <div>
+      <div class="over"><span class="rule"></span>故事</div>
+      <h2>山谷里的第一晚</h2>
+      <p>最早，人们想知道河水再涨两尺，下游的人家还来不来得及搬。他们造了一条和真的一样的河，让它先涨了一次。</p>
+      <p>你在这条河附近醒来。白庭训练馆里领的剑不见了，刚包好的药也没了。一个叫阿禾的姑娘把你带进了村。</p>
+      <p>天黑后，流星落在了村子附近。阿禾和大伙儿进了庇护所。她在门口等你答应守到天亮，才把门闩落下去。</p>
+    </div>
+    <a class="poster" data-watch href="media/trailer.mp4" aria-label="播放 1 分 57 秒的实机演示">
+      <img src="media/bridge.jpg" alt="还没有修好的断桥和河边的房屋" loading="lazy" width="1600" height="784">
+      <span class="disc"><svg class="i" aria-hidden="true"><use href="#play"/></svg></span>
+      <span class="movie-caption">观看实机演示 <span>01:57</span></span>
+    </a>
+  </section>
+  <section class="wrap gallery" id="gallery">
+    <div class="over"><span class="rule"></span>实机画面</div>
+    <h2>从白庭到山顶</h2>
+    <div class="shots">
+      <figure><a href="media/hall.jpg"><img src="media/hall.jpg" alt="白庭陪练的眼睛亮起红光，手里的木锤已经举起" loading="lazy"></a>
+        <figcaption><h3>白庭训练馆</h3><p>练习闪避和连招，采药治疗。最后一课，你要和一具锁住手腕的陪练过招。</p></figcaption></figure>
+      <figure><a href="media/mage.jpg"><img src="media/mage.jpg" alt="俯视角战斗中，亡灵法师在火盆旁施法" loading="lazy"></a>
+        <figcaption><h3>过河以后</h3><p>找齐木板修好断桥。河对岸一片漆黑，点亮沿途的火盆，找到祭坛上的亡灵法师。</p></figcaption></figure>
+      <figure><a href="media/pass.jpg"><img src="media/pass.jpg" alt="挡在山口的机械公牛" loading="lazy"></a>
+        <figcaption><h3>山口的机械公牛</h3><p>它落地时连喊了两遍“不要靠近”。躲开冲撞，抓住它停下来的那一刻还击。</p></figcaption></figure>
+      <figure><a href="media/summit.jpg"><img src="media/summit.jpg" alt="两个人在山顶的火堆旁相对而坐" loading="lazy"></a>
+        <figcaption><h3>火堆旁的守山人</h3><p>他愿意送你回村，却不肯让你回白庭。先坐下来，听听他怎么说。</p></figcaption></figure>
+    </div>
+  </section>
+  <section class="guide" id="guide"><div class="wrap guide-grid">
+    <div>
+      <div class="over"><span class="rule"></span>试玩指南</div>
+      <h2>第一次玩</h2>
+      <p>Windows 64 位，键盘与鼠标操作。下载前请阅读<a class="textlink" href="https://github.com/SE-2026/HELLO-WORLD/blob/main/PLAY.md">试玩许可</a>。</p>
+      <a class="btn download" href="https://github.com/SE-2026/HELLO-WORLD/releases/download/v1.0.0/HELLO-WORLD-v1.0.0-Win64.zip"><svg class="i" aria-hidden="true"><use href="#dl"/></svg>下载游戏 <small>1.81 GB</small></a>
+      <div class="links"><a href="https://github.com/SE-2026/HELLO-WORLD/releases/tag/v1.0.0">版本说明</a><a href="https://github.com/SE-2026/HELLO-WORLD/releases/download/v1.0.0/SHA256SUMS.txt">SHA-256 校验</a></div>
+    </div>
+    <div class="questions">
+      <details open><summary>下载后怎么启动？</summary><p>完整解压 ZIP，双击 <code>SEGame.exe</code>，在主菜单选「新游戏」。保留旁边的 <code>Engine</code> 和 <code>SEGame</code> 文件夹。如提示缺少 Visual C++ 运行库，先运行随包提供的 <code>Engine\Extras\Redist\en-us\vc_redist.x64.exe</code>。</p></details>
+      <details><summary>键盘和鼠标怎么操作？</summary>
+        <dl><dt>移动</dt><dd>W A S D</dd><dt>缩放 / 旋转视角</dt><dd>滚轮 / 按住中键拖动</dd><dt>交互</dt><dd>F</dd><dt>背包 / 使用绑定物品</dt><dd>I / R</dd><dt>地图 / 任务</dt><dd>M / J</dd><dt>关闭界面 / 暂停</dt><dd>Esc</dd></dl>
+      </details>
+      <details><summary>怎么存档和退出？</summary><p>请先在篝火休整并完成存档。按 Esc 暂停后可以直接回主菜单，这一步不会额外保存。选「继续」会读取最近一次有效存档，通关后则会回到所选结局的完成页。在主菜单确认「退出游戏」即可关闭程序。</p></details>
+      <details><summary>怎么反馈遇到的问题？</summary><p>请在<a class="textlink" href="https://github.com/SE-2026/HELLO-WORLD/issues/new/choose">公开反馈区</a>写下版本、所在场景和刚做过的操作。请勿上传原始素材、完整日志、存档或个人信息。</p></details>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 SE-2026 · HELLO WORLD</span><a href="https://github.com/SE-2026/HELLO-WORLD/blob/main/PLAY.md">制作人员与许可</a><a href="https://github.com/SE-2026/HELLO-WORLD">GitHub <svg class="i" aria-hidden="true"><use href="#out"/></svg></a></div></footer>
+<dialog id="viewer" aria-label="实机演示">
+  <div class="screen"><button type="button" aria-label="关闭" class="close"><svg class="i" aria-hidden="true"><use href="#x"/></svg></button>
+    <video controls preload="none" playsinline aria-label="游戏实机演示，中文语音与画面字幕" hidden></video>
+    <img hidden alt="">
+    <div class="viewer-nav"><button type="button" class="prev" aria-label="上一张"><svg class="i" aria-hidden="true"><use href="#arrow"/></svg></button>
+    <span aria-live="polite"></span><button type="button" class="next" aria-label="下一张"><svg class="i" aria-hidden="true"><use href="#arrow"/></svg></button></div>
+  </div>
+</dialog>
+</body>
+</html>
