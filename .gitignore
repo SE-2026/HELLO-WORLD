@@ -1,0 +1,21 @@
+# Explicitly allow only public site files.
+*
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/PLAY.md
+!/index.html
+!/style.css
+!/player.js
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/bug.yml
+!/media/
+!/media/hall.jpg
+!/media/valley.jpg
+!/media/summit.jpg
+!/media/bridge.jpg
+!/media/sky.jpg
+!/media/mage.jpg
+!/media/pass.jpg
+!/media/trailer.mp4

@@ -1,0 +1,28 @@
+name: 试玩问题与建议
+description: 告诉我们在哪里遇到了什么问题，或哪段体验值得改进。
+title: "[试玩] "
+body:
+  - type: markdown
+    attributes:
+      value: 这里的内容对所有人公开。请不要上传游戏资源、存档、完整日志或个人信息。截图请遮住账号和桌面通知。
+  - type: input
+    id: version
+    attributes:
+      label: 游戏版本和系统
+      placeholder: 例如 v1.0.0，Windows 11
+    validations:
+      required: true
+  - type: input
+    id: scene
+    attributes:
+      label: 当时在哪里
+      placeholder: 例如白庭训练馆的草药台
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 发生了什么
+      description: 你刚做了什么？实际看到什么？希望有什么变化？
+    validations:
+      required: true
