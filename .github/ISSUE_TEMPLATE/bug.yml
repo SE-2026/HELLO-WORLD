@@ -8,21 +8,21 @@ body:
   - type: input
     id: version
     attributes:
-      label: 游戏版本和系统
-      placeholder: 例如 v1.0.0，Windows 11
+      label: 游戏版本和系统（选填）
+      placeholder: 例如 v1.1.0，Windows 11
     validations:
-      required: true
+      required: false
   - type: input
     id: scene
     attributes:
-      label: 当时在哪里
+      label: 当时在哪里（选填）
       placeholder: 例如白庭训练馆的草药台
     validations:
-      required: true
+      required: false
   - type: textarea
     id: details
     attributes:
-      label: 发生了什么
-      description: 你刚做了什么？实际看到什么？希望有什么变化？
+      label: 试玩感受或建议
+      description: 一句话也可以。
     validations:
       required: true

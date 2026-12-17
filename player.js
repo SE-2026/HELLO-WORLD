@@ -77,3 +77,47 @@ viewer.addEventListener('close', () => {
   }
   still.removeAttribute('src');
 });
+
+const feedback = $('#feedback-form');
+const message = $('#message');
+const count = $('#feedback-count');
+const copy = $('#feedback-copy');
+const statusText = $('#copy-state');
+count.hidden = copy.hidden = false;
+
+function updateFeedback() {
+  message.setCustomValidity('');
+  statusText.textContent = '';
+  count.textContent = message.value.length + ' / ' + message.maxLength;
+}
+updateFeedback();
+message.addEventListener('input', updateFeedback);
+window.addEventListener('pageshow', updateFeedback);
+function hasFeedback() {
+  if (message.value.trim()) return true;
+  message.setCustomValidity('请先写一句反馈。');
+  message.reportValidity();
+  return false;
+}
+feedback.addEventListener('submit', event => {
+  if (!hasFeedback()) {
+    event.preventDefault();
+    return;
+  }
+  const version = $('#version').value;
+  const prefix = version === '不确定' ? '试玩反馈' : version;
+  const words = Array.from(message.value.trim().replace(/\s+/gu, ' '));
+  const summary = words.slice(0, 32).join('') + (words.length > 32 ? '…' : '');
+  feedback.elements.title.value = '[' + prefix + '] ' + summary;
+});
+copy.addEventListener('click', async () => {
+  if (!hasFeedback()) return;
+  try {
+    await navigator.clipboard.writeText(message.value.trim());
+    statusText.textContent = '已复制';
+  } catch {
+    message.focus();
+    message.select();
+    statusText.textContent = '文字已选中，请手动复制';
+  }
+});
