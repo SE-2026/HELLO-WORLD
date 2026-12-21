@@ -2,7 +2,7 @@
 
 **单人俯视角动作冒险 · Windows 64 位 · 简体中文 · 键盘与鼠标**
 
-[**下载游戏 · v1.4.0 · 2.10 GB**](https://github.com/SE-2026/HELLO-WORLD/releases/download/v1.4.0/HELLO-WORLD-v1.4.0-Win64.zip)　｜　[游戏主页与实机演示](https://se-2026.github.io/HELLO-WORLD/)　｜　[版本说明](https://github.com/SE-2026/HELLO-WORLD/releases/tag/v1.4.0)　｜　[写一句反馈](https://se-2026.github.io/HELLO-WORLD/#feedback)
+[**下载游戏 · v1.4.1 · 2.10 GB**](https://github.com/SE-2026/HELLO-WORLD/releases/download/v1.4.1/HELLO-WORLD-v1.4.1-Win64.zip)　｜　[游戏主页与实机演示](https://se-2026.github.io/HELLO-WORLD/)　｜　[版本说明](https://github.com/SE-2026/HELLO-WORLD/releases/tag/v1.4.1)　｜　[写一句反馈](https://se-2026.github.io/HELLO-WORLD/#feedback)
 
 ![风车、谷仓与村口的麦田。游戏内实机画面](media/valley.jpg)
 
@@ -22,17 +22,17 @@
 | --- | --- |
 | ![陪练突然举起锤子](media/hall.jpg) | ![机械公牛守在山口](media/pass.jpg) |
 
-## v1.4.0「锋芒再起」
+## v1.4.1「冰晶与月影」
 
-同一枪命中同一个敌人的普通散射弹会合计显示实际扣血，双响追加弹单独显示。砺锋、背锋和刻痕碎裂等效果有了各自的颜色和标记。
+浮石之约的终点平台覆上积雪，冰之精灵的六芒星弹幕会短暂让出通道。猫姬砸落前，外圈标出落点范围，内圈收拢提示落地时机。
 
-守山人一战也可以中途撤退。活着离开战区，在山脚营火存档，下一次就从山脚出发。回到山顶按 F 即可再次挑战。
+背包里相同的可堆叠物品现在可以拖到一起了。如果一格装不下，多出的部分会留在原格。
 
-[查看本次更新与下载说明](https://github.com/SE-2026/HELLO-WORLD/releases/tag/v1.4.0)
+[查看本次更新与下载说明](https://github.com/SE-2026/HELLO-WORLD/releases/tag/v1.4.1)
 
 ## 第一次玩
 
-1. 下载 [HELLO-WORLD-v1.4.0-Win64.zip](https://github.com/SE-2026/HELLO-WORLD/releases/download/v1.4.0/HELLO-WORLD-v1.4.0-Win64.zip)，完整解压。请保留 `Engine`、`SEGame` 和 `SEGame.exe` 的相对位置。GitHub 附带的两个 Source code 压缩包只收录本页所在的公开资料。
+1. 下载 [HELLO-WORLD-v1.4.1-Win64.zip](https://github.com/SE-2026/HELLO-WORLD/releases/download/v1.4.1/HELLO-WORLD-v1.4.1-Win64.zip)，完整解压。请保留 `Engine`、`SEGame` 和 `SEGame.exe` 的相对位置。GitHub 附带的两个 Source code 压缩包只收录本页所在的公开资料。
 2. 双击 **SEGame.exe**，确认画面设置后选择「新游戏」。如提示缺少 Microsoft Visual C++ 运行库，请运行包内的 `Engine\Extras\Redist\en-us\vc_redist.x64.exe`。
 3. **离开前先在篝火休整并存档。** 从暂停菜单回到主菜单不会额外存档。「继续」会读取最近的有效存档，通关后则回到所选结局的完成页。
 
@@ -45,6 +45,6 @@
 | 地图、任务 | M、J |
 | 关闭当前界面或暂停 | Esc |
 
-[校验文件](https://github.com/SE-2026/HELLO-WORLD/releases/download/v1.4.0/SHA256SUMS.txt) · [试玩许可与制作人员](PLAY.md) · [已有反馈](https://github.com/SE-2026/HELLO-WORLD/issues)
+[校验文件](https://github.com/SE-2026/HELLO-WORLD/releases/download/v1.4.1/SHA256SUMS.txt) · [试玩许可与制作人员](PLAY.md) · [已有反馈](https://github.com/SE-2026/HELLO-WORLD/issues)
 
 [在官网写一句反馈](https://se-2026.github.io/HELLO-WORLD/#feedback)，标题和版本会自动填好。登录 GitHub 并确认提交后，反馈会公开。请勿上传存档、原始资源、完整日志或个人信息。
